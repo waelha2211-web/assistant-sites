@@ -1,27 +1,66 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>محل حلويات شامية</title>
-<meta name="description" content="محل حلويات شامية فيه الأصناف وساعات الدوام">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حلويات شامية</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#0b1226;color:#f5efe0;line-height:1.9}
-.hero{padding:56px 20px 40px;text-align:center;background:radial-gradient(ellipse at top,#1d2c52,#0b1226 70%);border-bottom:2px solid #c9a227}
-.hero .moon{font-size:40px}.hero h1{margin:10px 0 6px;font-size:clamp(28px,7vw,44px);color:#e8c766}
-.hero p{margin:0 auto;max-width:620px;color:#cfd6ea}
-main{max-width:820px;margin:0 auto;padding:28px 18px 10px;display:grid;gap:18px}
-.card{background:#131d3a;border:1px solid #2a3a66;border-radius:18px;padding:22px}
-.card h2{margin:0 0 8px;color:#e8c766;font-size:22px}.card p{margin:0;color:#e6e2d4}
-footer{text-align:center;padding:26px 18px 40px;color:#93a0c2;font-size:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6;color:#222;background:#fafafa}
+.container{max-width:640px;margin:0 auto;padding:1.5rem}
+header{text-align:center;padding:2rem 0 1rem}
+h1{font-size:2rem;font-weight:700;color:#3a2e2e}
+.tagline{font-size:1rem;color:#555;margin-top:.5rem}
+section{margin:2rem 0}
+h2{font-size:1.4rem;font-weight:600;color:#3a2e2e;margin-bottom:1rem;border-bottom:2px solid #d4a373;padding-bottom:.3rem}
+ul.products{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+ul.products li{background:#fff;border:1px solid #eee;border-radius:8px;padding:1rem;text-align:center;box-shadow:0 2px 4px rgba(0,0,0,.04)}
+ul.products li strong{display:block;font-size:1.1rem;margin-bottom:.3rem;color:#3a2e2e}
+ul.products li span{font-size:.9rem;color:#666}
+.hours{background:#fff;border:1px solid #eee;border-radius:8px;padding:1.5rem;box-shadow:0 2px 4px rgba(0,0,0,.04)}
+.hours p{margin:.5rem 0}
+.strong{font-weight:600}
+footer{text-align:center;padding:2rem 1rem;font-size:.9rem;color:#777}
+@media (max-width:480px){
+  h1{font-size:1.7rem}
+  h2{font-size:1.2rem}
+  ul.products li{padding:.8rem}
+}
 </style>
 </head>
 <body>
-<header class="hero"><div class="moon">🌙</div><h1>محل حلويات شامية</h1><p>محل حلويات شامية فيه الأصناف وساعات الدوام</p></header>
-<main>
-<section class="card"><h2>الأصناف</h2><p>تُعرض الأصناف هنا. أرسل أسماءها بأمر تعديل الموقع وسأضيفها كما هي.</p></section>
-<section class="card"><h2>ساعات الدوام</h2><p>تُضاف ساعات الدوام هنا عند تزويدنا بها.</p></section>
-</main>
-<footer>صفحة أولى بُنيت بقالب احتياطي، وقابلة للتعديل والتطوير في أي وقت.</footer>
+<div class="container">
+<header>
+<h1>حلويات شامية</h1>
+<p class="tagline">أصالة النكهة وجودة الصنع</p>
+</header>
+
+<section>
+<h2>أصنافنا</h2>
+<ul class="products">
+<li><strong>كنافة</strong><span>جبنة / كريمة</span></li>
+<li><strong>بقلاوة</strong><span>فستق / جوز</span></li>
+<li><strong>عوارق</strong><span>قشطة / تمر</span></li>
+<li><strong>معمول</strong><span>تمر / فستق / جوز</span></li>
+<li><strong>قطايف</strong><span>جبنة / جوز (موسمية)</span></li>
+<li><strong>غريبة</strong><span>سادة / فستق</span></li>
+</ul>
+</section>
+
+<section>
+<h2>ساعات الدوام</h2>
+<div class="hours">
+<p><span class="strong">الأحد – الخميس:</span> 9:00 صباحاً – 10:00 مساءً</p>
+<p><span class="strong">الجمعة:</span> 10:00 صباحاً – 10:00 مساءً</p>
+<p><span class="strong">السبت:</span> 9:00 صباحاً – 10:00 مساءً</p>
+<p>قد تتغير الأوقات في المناسبات والأعياد.</p>
+</div>
+</section>
+
+<footer>
+© حلويات شامية — صنع بحب
+</footer>
+</div>
 </body>
 </html>
